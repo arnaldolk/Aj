@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arnaldo André Domingos — Desenvolvedor Web Angola</title>
+  <meta name="description" content="Desenvolvimento web full-stack em Angola. Plataformas para empresas, governo e educação. Contacta pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────── -->
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <div class="nav-mark" data-i18n="nav_mark"></div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btn-pt" class="active" onclick="setLang('pt')">PT</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────── -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-terminal" id="heroBoot"></div>
+    <h1 class="hero-headline" data-i18n="hero_headline"></h1>
+    <p class="hero-sub" data-i18n="hero_sub"></p>
+    <div class="cta-row">
+      <a href="https://wa.me/244937140075" target="_blank" rel="noopener"
+         class="btn btn-wa" data-i18n="hero_cta1"></a>
+      <button type="button" class="btn btn-ghost"
+              onclick="scrollToSection('servicos')"
+              data-i18n="hero_cta2"></button>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">↓</div>
+</section>
+
+<!-- ── SERVICES ──────────────────────────────── -->
+<section id="servicos" class="section-pad" style="scroll-margin-top:76px">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="svc_eyebrow"></span>
+    <h2 class="section-title" data-i18n="svc_title"></h2>
+    <div class="svc-grid">
+
+      <div class="svc-card">
+        <span class="svc-tag" data-i18n="svc1_tag"></span>
+        <h3 class="svc-name" data-i18n="svc1_title"></h3>
+        <p class="svc-desc" data-i18n="svc1_desc"></p>
+      </div>
+
+      <div class="svc-card">
+        <span class="svc-tag" data-i18n="svc2_tag"></span>
+        <h3 class="svc-name" data-i18n="svc2_title"></h3>
+        <p class="svc-desc" data-i18n="svc2_desc"></p>
+      </div>
+
+      <div class="svc-card">
+        <span class="svc-tag" data-i18n="svc3_tag"></span>
+        <h3 class="svc-name" data-i18n="svc3_title"></h3>
+        <p class="svc-desc" data-i18n="svc3_desc"></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ── PROJECTS ──────────────────────────────── -->
+<section id="projetos" class="section-pad" style="scroll-margin-top:76px">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="proj_eyebrow"></span>
+    <h2 class="section-title" data-i18n="proj_title"></h2>
+    <div class="projects-list">
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-name">Zênit Angola</span>
+          <span class="domain-tag" data-i18n="domain_edu"></span>
+        </div>
+        <p class="project-desc" data-i18n="proj_zenit"></p>
+        <p class="project-stack">PHP &middot; MySQL &middot; HTML &middot; CSS &middot; JavaScript</p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-name">ARIS</span>
+          <span class="domain-tag" data-i18n="domain_identity"></span>
+        </div>
+        <p class="project-desc" data-i18n="proj_aris"></p>
+        <p class="project-stack">HTML &middot; CSS &middot; JavaScript &middot; PHP &middot; MySQL</p>
+        <p class="project-note" data-i18n="note_aris"></p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-name">CodeFarma</span>
+          <span class="domain-tag" data-i18n="domain_health"></span>
+        </div>
+        <p class="project-desc" data-i18n="proj_codefarma"></p>
+        <p class="project-stack">HTML &middot; CSS &middot; JavaScript &middot; PHP &middot; MySQL</p>
+        <p class="project-note" data-i18n="note_codefarma"></p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-name">CIS — Code IMPTEL Store</span>
+          <span class="domain-tag" data-i18n="domain_community"></span>
+        </div>
+        <p class="project-desc" data-i18n="proj_cis"></p>
+        <p class="project-stack">HTML &middot; CSS &middot; JavaScript &middot; PHP &middot; MySQL</p>
+        <a class="project-link" href="https://cis.freedev.app"
+           target="_blank" rel="noopener">
+          <span data-i18n="view_project"></span> &rarr;
+        </a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-name">Code Stark — Microcrédito</span>
+          <span class="domain-tag" data-i18n="domain_finance"></span>
+        </div>
+        <p class="project-desc" data-i18n="proj_codestark"></p>
+        <p class="project-stack">HTML &middot; CSS &middot; JavaScript &middot; PHP &middot; MySQL</p>
+        <p class="project-note" data-i18n="note_codestark"></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ── WHY ME ────────────────────────────────── -->
+<section id="porquemim" class="section-pad" style="scroll-margin-top:76px">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="why_eyebrow"></span>
+    <h2 class="section-title" data-i18n="why_title"></h2>
+    <div class="why-grid">
+
+      <div class="why-item">
+        <span class="why-tag" data-i18n="why1_tag"></span>
+        <h3 class="why-name" data-i18n="why1_title"></h3>
+        <p class="why-desc" data-i18n="why1_desc"></p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-tag" data-i18n="why2_tag"></span>
+        <h3 class="why-name" data-i18n="why2_title"></h3>
+        <p class="why-desc" data-i18n="why2_desc"></p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-tag" data-i18n="why3_tag"></span>
+        <h3 class="why-name" data-i18n="why3_title"></h3>
+        <p class="why-desc" data-i18n="why3_desc"></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ──────────────────────────────── -->
+<section class="cta-final" id="contacto">
+  <div class="wrap">
+    <span class="cta-eyebrow" data-i18n="cta_eyebrow"></span>
+    <h2 class="cta-headline" data-i18n="cta_headline"></h2>
+    <p class="cta-sub" data-i18n="cta_sub"></p>
+    <a href="https://wa.me/244937140075" target="_blank" rel="noopener"
+       class="btn btn-wa btn-xl" data-i18n="cta_btn"></a>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────── -->
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-links">
+      <a href="mailto:arnaldoestudo2@gmail.com">arnaldoestudo2@gmail.com</a>
+      <a href="https://github.com/arnaldolk" target="_blank" rel="noopener">github.com/arnaldolk</a>
+      <a href="https://wa.me/244937140075" target="_blank" rel="noopener">+244 937 140 075</a>
+    </div>
+    <div class="footer-right">
+      <div class="footer-status" data-i18n="footer_status"></div>
+      <p class="footer-copy" data-i18n="footer_copy"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
